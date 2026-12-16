@@ -1,0 +1,1808 @@
+{
+  "dataset_name": "AI Governance Hub initial regulatory requirements and controls",
+  "dataset_version": "0.2.0",
+  "as_of_date": "2026-12-14",
+  "jurisdiction": "European Union; intended initial customer market Belgium",
+  "disclaimer": "Engineering starter dataset for issue-spotting and workflow design. Not legal advice, a complete legal inventory, or a determination of compliance. Verify current official text, national law, guidance and facts before customer use.",
+  "sources": [
+    {
+      "source_id": "SRC-AIA-2026-07",
+      "framework": "EU_AI_ACT",
+      "title": "Regulation (EU) 2024/1689, consolidated text as at 27 July 2026",
+      "version": "02024R1689-20260727",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "legal_force": "binding_eu_regulation",
+      "reviewed_on": "2026-11-11",
+      "notes": "Consolidated documentary version incorporates Regulation (EU) 2026/1744. The authentic acts in the Official Journal prevail."
+    },
+    {
+      "source_id": "SRC-GDPR-2016",
+      "framework": "GDPR",
+      "title": "Regulation (EU) 2016/679 (GDPR)",
+      "version": "32016R0679",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "legal_force": "binding_eu_regulation",
+      "reviewed_on": "2026-11-11",
+      "notes": "Use current official text and relevant EDPB / Belgian DPA guidance when implementing controls."
+    },
+    {
+      "source_id": "SRC-ISO42001-2023",
+      "framework": "ISO_IEC_42001",
+      "title": "ISO/IEC 42001:2023 Artificial intelligence management system",
+      "version": "2023",
+      "url": "https://www.iso.org/standard/42001",
+      "legal_force": "voluntary_standard",
+      "reviewed_on": "2026-11-11",
+      "notes": "Use as management-system alignment reference only. The standard is copyrighted; this dataset does not reproduce its text or claim conformity."
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "AIA-SCOPE-ROLE-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Articles 2, 3 and 25",
+      "title": "Determine AI Act scope and operator role",
+      "obligation_summary": "Determine whether the AI Act applies and document the organization's role for each use case (e.g. deployer, provider, importer or distributor). Reassess role where the organization markets a system under its name, substantially modifies it, or changes intended purpose in a way addressed by Article 25.",
+      "applies_to_roles": [
+        "provider",
+        "deployer",
+        "importer",
+        "distributor",
+        "product_manufacturer",
+        "authorised_representative"
+      ],
+      "applicability_conditions": [
+        "Organization is established in the EU, places/puts an AI system on the EU market or into service, deploys an AI system in the EU, or outputs are used in the EU; exact operator role must be established per system and supply-chain facts."
+      ],
+      "effective_from": "2026-08-02",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GOV-001",
+        "CTL-GOV-002",
+        "CTL-AIA-ROLE-001"
+      ],
+      "implementation_caveat": "Role is factual and context-dependent. Do not infer that every customer using a third-party chatbot is only a deployer in all circumstances. Escalate branding, substantial modification and changed intended-purpose cases.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART4-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 4",
+      "title": "AI literacy measures",
+      "obligation_summary": "Providers and deployers must take measures to support AI literacy of staff and other persons dealing with operation/use on their behalf, taking account of knowledge, experience, education, training, system context and affected persons/groups.",
+      "applies_to_roles": [
+        "provider",
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "Organization acts as provider or deployer; relevant staff or persons operate or use AI systems on its behalf."
+      ],
+      "effective_from": "2025-02-02",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-LIT-001",
+        "CTL-GOV-EVIDENCE-001",
+        "CTL-GOV-ROLE-001"
+      ],
+      "implementation_caveat": "The obligation is to take appropriate measures; it does not require guaranteeing a specific literacy level for every individual. Training records are useful evidence, but the law does not prescribe one universal course, exam or certificate.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART5-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 5(1)(a)-(h)",
+      "title": "Screen for prohibited AI practices",
+      "obligation_summary": "Do not place on the market, put into service or use AI systems for prohibited practices, subject to the precise scope and exceptions in Article 5.",
+      "applies_to_roles": [
+        "provider",
+        "deployer",
+        "importer",
+        "distributor"
+      ],
+      "applicability_conditions": [
+        "Any AI system within the AI Act scope; assess actual intended purpose and use, including prohibited manipulation/exploitation, social scoring, certain individual criminal-risk prediction, untargeted facial-image scraping, prohibited emotion inference and biometric categorisation, and specified real-time remote biometric identification."
+      ],
+      "effective_from": "2025-02-02",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-PROHIB-001",
+        "CTL-GOV-CHANGE-001"
+      ],
+      "implementation_caveat": "A simple questionnaire is a screening control, not a legal determination. Several prohibitions have carefully defined elements and exceptions; escalate any positive or ambiguous answer.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART5-002",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 5(1)(ba), (bb), 1a and 1b",
+      "title": "Screen for additional non-consensual intimate/sexual synthetic material prohibitions",
+      "obligation_summary": "Screen relevant systems and uses for generation/manipulation of specified realistic intimate/sexually explicit material without required consent, and specified child sexual abuse material/performance.",
+      "applies_to_roles": [
+        "provider",
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "System or use case has the relevant purpose/capability/use described in Article 5(1)(ba)/(bb); assess both provider/system design conditions and deployer use conditions in Article 5(1a)."
+      ],
+      "effective_from": "2026-12-02",
+      "applicability_mode": "current",
+      "last_reviewed": "2026-12-14",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-PROHIB-001",
+        "CTL-GOV-CHANGE-001"
+      ],
+      "implementation_caveat": "As of 11 November 2026 these amended prohibitions are scheduled to apply from 2 December 2026. Include a pre-effective-date readiness screen; do not mark them as already applicable.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-12-14",
+      "effective_date_notes": "General application began 2 August 2026; transitional grace period under Article 111(4) for systems placed on the market before 2 August 2026 expired on 2 December 2026."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXIII-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 6(2)-(3), Annex III",
+      "title": "Screen Annex III high-risk use cases",
+      "obligation_summary": "Determine whether intended purpose falls within an Annex III use case and assess the narrowly defined Article 6(3) exclusion conditions and applicable amendments.",
+      "applies_to_roles": [
+        "provider",
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "System intended purpose may fall within an Annex III area, including specified biometrics, critical infrastructure, education, employment, essential services, law enforcement, migration/asylum/border control or administration of justice/democratic processes."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-HR-ANNEXIII-001",
+        "CTL-AIA-ROLE-001",
+        "CTL-GOV-RISK-001"
+      ],
+      "implementation_caveat": "Chapter III Sections 1-3 high-risk requirements for Article 6(2)/Annex III systems are scheduled to apply from 2 December 2027. Screen and plan now; avoid representing the future obligations as currently applicable. Article 6(3) exclusions require documented conditions and may not be used for profiling of natural persons.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "Chapter III Sections 1-3 for Article 6(2)/Annex III systems: 2 December 2027, subject to any subsequent legislative amendment."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXI-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 6(1), Annex I",
+      "title": "Screen product-related high-risk AI systems",
+      "obligation_summary": "Determine whether the AI system is a safety component of, or itself, a product covered by Annex I legislation requiring third-party conformity assessment.",
+      "applies_to_roles": [
+        "provider",
+        "product_manufacturer",
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "AI system is connected to a product covered by the Union harmonisation legislation listed in Annex I and the relevant third-party conformity assessment condition is met."
+      ],
+      "effective_from": "2028-08-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-HR-ANNEXI-001",
+        "CTL-AIA-ROLE-001"
+      ],
+      "implementation_caveat": "The relevant Chapter III high-risk requirements are scheduled to apply from 2 August 2028 for Article 6(1)/Annex I systems. This is unlikely to be the first MVP target segment but should be represented in the data model.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "Chapter III Sections 1-3 for Article 6(1)/Annex I systems: 2 August 2028, subject to any subsequent legislative amendment."
+    },
+    {
+      "requirement_id": "AIA-ART13-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 13",
+      "title": "Obtain and review information for deployers of high-risk systems",
+      "obligation_summary": "For high-risk systems, providers must make required information available to deployers so they can interpret outputs and use the system appropriately. A deployer should obtain and review provider instructions/documentation relevant to its obligations.",
+      "applies_to_roles": [
+        "provider"
+      ],
+      "applicability_conditions": [
+        "Organization is provider of a high-risk AI system; where customer is deployer, collect provider instructions as supporting input to Article 26 controls."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-VENDOR-001"
+      ],
+      "implementation_caveat": "Article 13 is a provider obligation, not a blanket obligation imposed on every SME deploying third-party AI. For a deployer, treat vendor documentation review as an implementation control supporting safe use and Article 26.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART25-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 25",
+      "title": "Review value-chain role changes",
+      "obligation_summary": "Assess whether branding, substantial modification or a change of intended purpose causes an organization to assume provider responsibilities for a high-risk AI system.",
+      "applies_to_roles": [
+        "deployer",
+        "distributor",
+        "importer",
+        "product_manufacturer"
+      ],
+      "applicability_conditions": [
+        "Organization modifies, rebrands, places on market, puts into service, or changes intended purpose of a system in a way covered by Article 25."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-ROLE-001",
+        "CTL-GOV-CHANGE-001"
+      ],
+      "implementation_caveat": "Role transfer depends on facts and the precise Article 25 conditions. Do not automatically label normal configuration or prompt customization as substantial modification.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART26-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 26(1)-(2)",
+      "title": "Use high-risk systems according to instructions and assign competent human oversight",
+      "obligation_summary": "Deployers of high-risk AI systems must take appropriate technical and organisational measures to use systems according to instructions and assign human oversight to natural persons with necessary competence, training, authority and support.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "Organization deploys an AI system classified as high-risk under Article 6 and the relevant high-risk obligations have become applicable to that system."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-HR-OPS-001",
+        "CTL-AIA-HR-HUMAN-001"
+      ],
+      "implementation_caveat": "High-risk obligations apply on the delayed dates in Article 113 as amended. Not every user review of a generative-AI output is automatically the formal Article 26 human-oversight obligation.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART26-003",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 26(4)-(5)",
+      "title": "Monitor high-risk system operation and manage input data",
+      "obligation_summary": "Deployers must monitor operation on the basis of instructions and, where relevant, ensure input data is relevant and sufficiently representative to the extent they control the input data.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "High-risk AI system is deployed and the relevant Article 26 obligations apply; deployer controls relevant input data."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-HR-OPS-001",
+        "CTL-AIA-HR-DATA-001"
+      ],
+      "implementation_caveat": "Input-data obligations are qualified by the extent the deployer controls input data. Monitoring design should follow provider instructions and the use context.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART26-006",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 26(6)-(7)",
+      "title": "Retain logs and notify affected workers where applicable",
+      "obligation_summary": "Deployers must keep automatically generated logs under their control for an appropriate period of at least six months, unless otherwise provided in applicable Union or national law; workplace deployers have additional worker/representative information duties.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "High-risk AI system; relevant automatically generated logs are under deployer control; and/or system is used in the workplace with workers subject to the specific notification conditions."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-HR-LOG-001",
+        "CTL-AIA-WORKPLACE-001"
+      ],
+      "implementation_caveat": "The six-month rule is not a blanket retention period for all AI data. It applies to automatically generated logs under the deployer's control in Article 26(6), subject to applicable law. Worker notice must be handled in context with employment law.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART26-008",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 26(5), (11)-(12)",
+      "title": "Escalate serious risks, incidents and explain affected-person decisions where required",
+      "obligation_summary": "Deployers have duties to inform relevant parties/authorities in specified circumstances and, in certain cases, inform affected persons that they are subject to use of a high-risk AI system.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "High-risk AI system deployed; a serious incident, risk or specified decision affecting a person occurs; conditions and applicable dates must be checked."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-HR-INCIDENT-001",
+        "CTL-AIA-HR-NOTICE-001"
+      ],
+      "implementation_caveat": "The exact notification trigger, recipient and timing must be implemented from the applicable paragraph and current law; the MVP should create escalation tasks rather than automate legal notifications.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "For Annex III systems under Article 6(2): 2 December 2027. For Annex I product-related systems under Article 6(1): 2 August 2028. Check transitional provisions for systems already placed on the market or put into service and any later amendments."
+    },
+    {
+      "requirement_id": "AIA-ART27-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 27",
+      "title": "Screen whether a fundamental rights impact assessment (FRIA) is required",
+      "obligation_summary": "Certain deployers must perform a FRIA before first use of specified high-risk AI systems, describing use, duration/frequency, affected groups, risks, human oversight and mitigation.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "High-risk system under Article 6(2), excluding Annex III point 2, deployed by a body governed by public law or private entity providing public services, or a deployer of Annex III point 5(b) creditworthiness/credit scoring or 5(c) life/health insurance risk assessment/pricing systems."
+      ],
+      "effective_from": "2027-12-02",
+      "applicability_mode": "future_preparation",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-FRIA-001"
+      ],
+      "implementation_caveat": "FRIA is not required for every SME or every high-risk AI system. Screen the specific categories and exceptions. It may be coordinated with a GDPR DPIA but the assessments are not identical.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "Article 27 applies to specified Article 6(2)/Annex III cases; relevant Chapter III application date is 2 December 2027."
+    },
+    {
+      "requirement_id": "AIA-ART50-001",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 50(1)",
+      "title": "Disclose direct interaction with AI where the provider obligation applies",
+      "obligation_summary": "Providers must design/develop AI systems intended to interact directly with natural persons so that those persons are informed they are interacting with AI, unless this is obvious in context or an exception applies.",
+      "applies_to_roles": [
+        "provider"
+      ],
+      "applicability_conditions": [
+        "Organization provides an AI system intended to interact directly with natural persons. A company merely deploying a third-party chatbot should identify provider responsibility and any separate deployer transparency duties."
+      ],
+      "effective_from": "2026-08-02",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-TRANSP-001",
+        "CTL-AIA-ROLE-001"
+      ],
+      "implementation_caveat": "This paragraph is a provider obligation. Do not assign it automatically to a customer using a vendor chatbot; check whether the customer has become provider or has other transparency duties under law.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART50-002",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 50(2)",
+      "title": "Mark synthetic outputs in machine-readable format where the provider obligation applies",
+      "obligation_summary": "Providers of AI systems generating synthetic audio, image, video or text must ensure outputs are marked in machine-readable format and detectable as artificially generated/manipulated, subject to technical feasibility and statutory exceptions.",
+      "applies_to_roles": [
+        "provider"
+      ],
+      "applicability_conditions": [
+        "Organization is provider of an AI system generating synthetic audio, image, video or text; assess exceptions for assistive editing, no substantial alteration, law-enforcement authorisation, and technical feasibility."
+      ],
+      "effective_from": "2026-08-02",
+      "applicability_mode": "current_conditional",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-TRANSP-002",
+        "CTL-AIA-ROLE-001"
+      ],
+      "implementation_caveat": "For relevant systems placed on the market before 2 August 2026, the amendment provides a transitional date of 2 December 2026. This is a provider-side technical marking duty, not a general obligation for every business user to watermark all AI text.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART50-003",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 50(3)",
+      "title": "Inform persons exposed to emotion recognition or biometric categorisation systems",
+      "obligation_summary": "Deployers of emotion-recognition or biometric-categorisation systems must inform exposed natural persons of system operation, subject to stated exceptions.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "Organization deploys an emotion-recognition or biometric-categorisation system within Article 50(3); also screen Article 5 prohibitions, because some uses may be prohibited."
+      ],
+      "effective_from": "2026-08-02",
+      "applicability_mode": "current_conditional",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-AIA-TRANSP-001",
+        "CTL-AIA-PROHIB-001"
+      ],
+      "implementation_caveat": "This is not a blanket notice requirement for ordinary generative AI. Screen first for Article 5 prohibitions and exact system type.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "AIA-ART50-004",
+      "framework": "EU_AI_ACT",
+      "citation": "Article 50(4)-(5)",
+      "title": "Disclose deepfakes and certain AI-generated public-interest text",
+      "obligation_summary": "Deployers must disclose specified deepfake content and AI-generated/manipulated text published to inform the public on matters of public interest, subject to the statutory exceptions; information must be clear, distinguishable and accessible at the required time.",
+      "applies_to_roles": [
+        "deployer"
+      ],
+      "applicability_conditions": [
+        "Organization deploys a system to generate/manipulate image, audio or video constituting a deepfake, or text published to inform the public on matters of public interest. Check artistic/creative/satirical/fictional and editorial-review exceptions as relevant."
+      ],
+      "effective_from": "2026-08-02",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-AIA-TRANSP-003",
+        "CTL-AIA-TRANSP-001"
+      ],
+      "implementation_caveat": "Do not apply the public-interest text rule to all marketing copy, internal reports or ordinary AI-assisted writing. Assess the defined purpose, content and exceptions.",
+      "source_id": "SRC-AIA-2026-07",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART5-001",
+      "framework": "GDPR",
+      "citation": "Article 5",
+      "title": "Apply personal-data processing principles",
+      "obligation_summary": "Ensure lawfulness, fairness, transparency, purpose limitation, data minimisation, accuracy, storage limitation, integrity/confidentiality and accountability for personal-data processing.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "AI use involves personal data; determine the organization's controller/processor role and the processing operation."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-DATA-001",
+        "CTL-GDPR-ACCOUNT-001",
+        "CTL-GDPR-SEC-001"
+      ],
+      "implementation_caveat": "The platform should capture processing purposes, data categories, retention approach and safeguards; it cannot determine compliance from a yes/no personal-data field alone.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART6-001",
+      "framework": "GDPR",
+      "citation": "Article 6",
+      "title": "Identify and document a lawful basis",
+      "obligation_summary": "Each personal-data processing operation must have an applicable Article 6 lawful basis.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "Personal data is processed by or on behalf of the organization; controller must identify a lawful basis for each purpose."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-LAWFUL-001"
+      ],
+      "implementation_caveat": "The platform should capture the basis and rationale per purpose. It must not recommend consent by default or treat an AI vendor contract as the data subject lawful basis.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART9-001",
+      "framework": "GDPR",
+      "citation": "Article 9",
+      "title": "Screen and condition processing of special categories",
+      "obligation_summary": "Processing special-category personal data is prohibited unless an Article 9(2) condition applies, in addition to an Article 6 basis.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "AI workflow may process data revealing racial/ethnic origin, political opinions, religion/beliefs, trade-union membership, genetic data, biometric data for unique identification, health, sex life or sexual orientation."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-SPECIAL-001",
+        "CTL-GDPR-LAWFUL-001"
+      ],
+      "implementation_caveat": "Do not conflate all confidential or commercially sensitive information with Article 9 special-category data. Criminal-offence data is governed separately by Article 10.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART13-14-001",
+      "framework": "GDPR",
+      "citation": "Articles 13 and 14",
+      "title": "Provide required privacy information",
+      "obligation_summary": "Provide required information to data subjects when data are collected from them or obtained indirectly, subject to the respective exceptions.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "Personal data is processed and information obligations are triggered; identify data source, collection context, recipients and any relevant automated decision-making."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GDPR-TRANSP-001"
+      ],
+      "implementation_caveat": "Link to the relevant privacy notice and record review. Article 13/14 applicability and exceptions depend on the collection context.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART22-001",
+      "framework": "GDPR",
+      "citation": "Article 22",
+      "title": "Screen solely automated decisions with legal or similarly significant effects",
+      "obligation_summary": "Assess whether individuals are subject to a decision based solely on automated processing, including profiling, producing legal effects or similarly significantly affecting them; if so, assess exceptions and safeguards.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "AI output is used to make a decision about an individual; determine whether the decision is solely automated, its effect, and whether Article 22 exceptions/safeguards apply."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-AUTO-DEC-001",
+        "CTL-GDPR-TRANSP-001"
+      ],
+      "implementation_caveat": "AI assistance or recommendation with meaningful human decision-making is not automatically an Article 22 decision. Human involvement must be genuine, not merely rubber-stamping.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART24-001",
+      "framework": "GDPR",
+      "citation": "Article 24",
+      "title": "Implement and demonstrate controller accountability",
+      "obligation_summary": "Controller must implement appropriate technical and organisational measures and be able to demonstrate that processing is performed in accordance with GDPR.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "Organization acts as controller for the processing operation."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-ACCOUNT-001",
+        "CTL-GOV-EVIDENCE-001"
+      ],
+      "implementation_caveat": "This is an overarching accountability obligation; control selection must be proportionate to the nature, scope, context, purposes and risks of processing.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART25-001",
+      "framework": "GDPR",
+      "citation": "Article 25",
+      "title": "Apply data protection by design and by default",
+      "obligation_summary": "Implement appropriate technical and organisational measures at design time and by default, considering state of the art, costs, nature/scope/context/purposes and risks.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "Organization determines purposes and means of processing involving personal data; controls should be embedded in design and configuration."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GDPR-PRIVACY-DESIGN-001"
+      ],
+      "implementation_caveat": "This is not a generic requirement to complete a separate form for every AI system; record design decisions and safeguards proportionate to processing.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART28-001",
+      "framework": "GDPR",
+      "citation": "Article 28",
+      "title": "Review processor relationships and Article 28 terms",
+      "obligation_summary": "Where a vendor processes personal data on behalf of the organization, use a processor providing sufficient guarantees and have the required contractual terms; assess subprocessors.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "AI vendor acts as processor for the specific processing. A vendor may act as an independent controller for some purposes; determine roles from facts and contract."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-VENDOR-001"
+      ],
+      "implementation_caveat": "Do not assume every SaaS or LLM vendor is always a processor. Record role by processing purpose, data flow, contract and vendor terms.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART30-001",
+      "framework": "GDPR",
+      "citation": "Article 30",
+      "title": "Maintain records of processing activities where required",
+      "obligation_summary": "Maintain written/electronic records of processing activities with required information, subject to the limited under-250-person exception and its conditions.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "Article 30 applies; the exception for organizations with fewer than 250 employees does not apply where processing is likely to result in a risk, is not occasional, or includes Article 9 special-category data or Article 10 criminal-conviction/offence data."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-ROPA-001"
+      ],
+      "implementation_caveat": "Do not assume a 20–250 employee SME is exempt. AI processing integrated into recurring business operations may be non-occasional. Check the precise Article 30(5) conditions.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART32-001",
+      "framework": "GDPR",
+      "citation": "Article 32",
+      "title": "Apply security appropriate to processing risk",
+      "obligation_summary": "Controller and processor must implement appropriate technical and organisational security measures, considering risks, including confidentiality, integrity, availability, resilience, restoration and testing as relevant.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "Personal data is processed; determine system, data sensitivity, threat environment, vendor and access model."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-SEC-001",
+        "CTL-GOV-ACCESS-001"
+      ],
+      "implementation_caveat": "Article 32 is risk-based and technology-neutral. The platform should track the security assessment and evidence, not declare a system secure based on a checklist alone.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART35-001",
+      "framework": "GDPR",
+      "citation": "Article 35",
+      "title": "Screen whether a DPIA is required and document the decision",
+      "obligation_summary": "A controller must carry out a DPIA before processing likely to result in high risk to individuals, including specified cases and operations on supervisory-authority lists.",
+      "applies_to_roles": [
+        "controller"
+      ],
+      "applicability_conditions": [
+        "Processing is likely to result in high risk; consider systematic/extensive evaluation with significant decisions, large-scale special-category/criminal data, systematic monitoring and relevant authority lists."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-DPIA-001"
+      ],
+      "implementation_caveat": "A DPIA is not required automatically for every AI system. The platform should screen, record reasoning, escalate uncertainty and support but not replace the controller/DPO assessment.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART44-49-001",
+      "framework": "GDPR",
+      "citation": "Articles 44-49",
+      "title": "Assess international transfers of personal data",
+      "obligation_summary": "Transfers of personal data to third countries/international organisations must satisfy Chapter V conditions, including adequacy or appropriate safeguards and applicable supplementary measures/derogations.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "Personal data is transferred or made accessible to a recipient in a third country or international organisation; assess onward transfers and remote access as relevant."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P1",
+      "control_ids": [
+        "CTL-GDPR-TRANSFER-001",
+        "CTL-GDPR-VENDOR-001"
+      ],
+      "implementation_caveat": "Do not infer a transfer solely from vendor headquarters or data-centre marketing. Map where data are accessed/processed, recipients, subprocessors and applicable transfer mechanism.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "GDPR-ART33-34-001",
+      "framework": "GDPR",
+      "citation": "Articles 33 and 34",
+      "title": "Integrate personal-data breach escalation",
+      "obligation_summary": "Controller must notify the supervisory authority of a personal-data breach unless unlikely to result in risk; communicate to affected individuals where likely high risk, subject to exceptions.",
+      "applies_to_roles": [
+        "controller",
+        "processor"
+      ],
+      "applicability_conditions": [
+        "A personal-data breach occurs in connection with the AI system or its vendors; processor must notify controller without undue delay under Article 33(2)."
+      ],
+      "effective_from": "2018-05-25",
+      "applicability_mode": "current_conditional",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GOV-INCIDENT-001",
+        "CTL-GDPR-SEC-001"
+      ],
+      "implementation_caveat": "The platform may capture and escalate incidents, but should not auto-submit notifications. Statutory time limits and risk thresholds need a separately reviewed workflow.",
+      "source_id": "SRC-GDPR-2016",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": ""
+    },
+    {
+      "requirement_id": "ISO42001-CTX-001",
+      "framework": "ISO_IEC_42001",
+      "citation": "Clause 4 (high-level mapping)",
+      "title": "Define AI management system context and scope",
+      "obligation_summary": "Define organizational context, interested parties and scope of the AI management system.",
+      "applies_to_roles": [
+        "organization"
+      ],
+      "applicability_conditions": [
+        "Organization chooses to use ISO/IEC 42001 as a voluntary management-system framework."
+      ],
+      "effective_from": "2023-12-18",
+      "applicability_mode": "voluntary_alignment",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GOV-SCOPE-001"
+      ],
+      "implementation_caveat": "Voluntary standard alignment, not a statutory obligation. Refer to the licensed standard for exact requirements; this dataset deliberately does not reproduce the standard text.",
+      "source_id": "SRC-ISO42001-2023",
+      "source_url": "https://www.iso.org/standard/42001",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "ISO edition publication date shown by ISO: 18 December 2023; this is a voluntary alignment reference, not a statutory effective date."
+    },
+    {
+      "requirement_id": "ISO42001-LEAD-001",
+      "framework": "ISO_IEC_42001",
+      "citation": "Clause 5 (high-level mapping)",
+      "title": "Establish leadership, policy and responsibilities",
+      "obligation_summary": "Establish leadership commitment, AI policy and assigned responsibilities for the AI management system.",
+      "applies_to_roles": [
+        "organization"
+      ],
+      "applicability_conditions": [
+        "Organization chooses to align its AI management system with ISO/IEC 42001."
+      ],
+      "effective_from": "2023-12-18",
+      "applicability_mode": "voluntary_alignment",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GOV-POLICY-001",
+        "CTL-GOV-ROLE-001"
+      ],
+      "implementation_caveat": "Voluntary alignment. An AI policy alone does not demonstrate operation of a complete AI management system.",
+      "source_id": "SRC-ISO42001-2023",
+      "source_url": "https://www.iso.org/standard/42001",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "ISO edition publication date shown by ISO: 18 December 2023; this is a voluntary alignment reference, not a statutory effective date."
+    },
+    {
+      "requirement_id": "ISO42001-RISK-001",
+      "framework": "ISO_IEC_42001",
+      "citation": "Clauses 6 and 8 (high-level mapping)",
+      "title": "Operate AI risk assessment and treatment processes",
+      "obligation_summary": "Establish repeatable AI risk assessment and treatment processes and operate them across relevant AI lifecycle activities.",
+      "applies_to_roles": [
+        "organization"
+      ],
+      "applicability_conditions": [
+        "Organization chooses to align its AI management system with ISO/IEC 42001."
+      ],
+      "effective_from": "2023-12-18",
+      "applicability_mode": "voluntary_alignment",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GOV-RISK-001",
+        "CTL-GOV-CHANGE-001"
+      ],
+      "implementation_caveat": "Voluntary alignment. ISO risk management is broader than an AI Act high-risk classification and should not be conflated with it.",
+      "source_id": "SRC-ISO42001-2023",
+      "source_url": "https://www.iso.org/standard/42001",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "ISO edition publication date shown by ISO: 18 December 2023; this is a voluntary alignment reference, not a statutory effective date."
+    },
+    {
+      "requirement_id": "ISO42001-PERF-001",
+      "framework": "ISO_IEC_42001",
+      "citation": "Clauses 9 and 10 (high-level mapping)",
+      "title": "Monitor, audit and improve the AI management system",
+      "obligation_summary": "Establish performance evaluation, internal audit, management review and continual-improvement processes.",
+      "applies_to_roles": [
+        "organization"
+      ],
+      "applicability_conditions": [
+        "Organization chooses to align its AI management system with ISO/IEC 42001."
+      ],
+      "effective_from": "2023-12-18",
+      "applicability_mode": "voluntary_alignment",
+      "priority": "P2",
+      "control_ids": [
+        "CTL-GOV-MONITOR-001",
+        "CTL-GOV-IMPROVE-001"
+      ],
+      "implementation_caveat": "Voluntary alignment. A platform can capture records but cannot establish certification or conformity on its own.",
+      "source_id": "SRC-ISO42001-2023",
+      "source_url": "https://www.iso.org/standard/42001",
+      "last_reviewed": "2026-11-11",
+      "effective_date_notes": "ISO edition publication date shown by ISO: 18 December 2023; this is a voluntary alignment reference, not a statutory effective date."
+    }
+  ],
+  "controls": [
+    {
+      "control_id": "CTL-GOV-001",
+      "title": "AI system inventory",
+      "objective": "Maintain a current register of AI systems, intended purposes, providers, owners, departments, lifecycle status and use context.",
+      "control_type": "inventory",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "AI system record",
+        "owner assignment",
+        "last review date"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-002",
+      "title": "Operator role and intended-purpose review",
+      "objective": "Record intended purpose, actual use, value-chain position and review triggers for provider/deployer/importer/distributor status.",
+      "control_type": "governance",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "role rationale",
+        "intended-purpose statement",
+        "change review"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-ROLE-001",
+      "title": "AI Act role and scope assessment",
+      "objective": "Determine territorial scope and operator role; escalate rebranding, substantial modification and changed intended purpose.",
+      "control_type": "assessment",
+      "priority": "P1",
+      "suggested_owner_role": "Legal / AI Governance",
+      "illustrative_evidence": "[scope determination, role rationale, reviewer approval]"
+    },
+    {
+      "control_id": "CTL-AIA-LIT-001",
+      "title": "Role-based AI literacy programme",
+      "objective": "Identify relevant groups, tailor measures to knowledge and AI use context, deliver/support learning and retain proportionate evidence.",
+      "control_type": "training",
+      "priority": "P1",
+      "suggested_owner_role": "HR / AI Governance",
+      "illustrative_evidence": [
+        "training plan",
+        "materials",
+        "attendance or participation records",
+        "review of adequacy"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-PROHIB-001",
+      "title": "Prohibited-practice screening",
+      "objective": "Screen intended purpose and actual use against Article 5 categories; stop/escalate potential prohibited practices for qualified review.",
+      "control_type": "assessment",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "questionnaire responses",
+        "trigger rationale",
+        "legal review or stop decision"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-ANNEXIII-001",
+      "title": "Annex III high-risk screening",
+      "objective": "Screen intended purpose against Annex III and document Article 6(3) exclusion reasoning where relevant.",
+      "control_type": "assessment",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "use-case mapping",
+        "exclusion rationale",
+        "legal review"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-ANNEXI-001",
+      "title": "Annex I product high-risk screening",
+      "objective": "Determine whether system is a product/safety component under Annex I legislation requiring third-party conformity assessment.",
+      "control_type": "assessment",
+      "priority": "P2",
+      "suggested_owner_role": "Product / Legal Lead",
+      "illustrative_evidence": [
+        "product mapping",
+        "conformity-assessment evidence"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-VENDOR-001",
+      "title": "High-risk provider documentation review",
+      "objective": "Obtain and review provider instructions and relevant system documentation for applicable high-risk deployments.",
+      "control_type": "vendor_management",
+      "priority": "P2",
+      "suggested_owner_role": "Procurement / AI Governance",
+      "illustrative_evidence": [
+        "instructions for use",
+        "provider documentation review"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-OPS-001",
+      "title": "High-risk system operational controls",
+      "objective": "Document permitted use, monitoring responsibilities, escalation and operation in accordance with provider instructions.",
+      "control_type": "operational",
+      "priority": "P2",
+      "suggested_owner_role": "System Owner",
+      "illustrative_evidence": [
+        "operating procedure",
+        "monitoring records",
+        "review record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-HUMAN-001",
+      "title": "Competent human oversight",
+      "objective": "Assign named human overseers with appropriate competence, training, authority and support where Article 26 applies.",
+      "control_type": "human_oversight",
+      "priority": "P2",
+      "suggested_owner_role": "Business Owner",
+      "illustrative_evidence": [
+        "oversight assignment",
+        "training record",
+        "override/escalation procedure"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-DATA-001",
+      "title": "High-risk input-data controls",
+      "objective": "Where the deployer controls input data, document relevance and representativeness checks as required by the applicable context.",
+      "control_type": "data_governance",
+      "priority": "P2",
+      "suggested_owner_role": "Data Owner",
+      "illustrative_evidence": [
+        "data suitability assessment",
+        "input validation controls"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-LOG-001",
+      "title": "High-risk log retention and access",
+      "objective": "Identify automatically generated logs under deployer control, access rights, integrity and applicable retention period (at least six months unless law provides otherwise).",
+      "control_type": "logging",
+      "priority": "P2",
+      "suggested_owner_role": "IT / System Owner",
+      "illustrative_evidence": [
+        "log configuration",
+        "retention setting",
+        "access record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-INCIDENT-001",
+      "title": "High-risk AI incident escalation",
+      "objective": "Create a process for recording and escalating serious risks, incidents and required notifications under the applicable AI Act provisions.",
+      "control_type": "incident_management",
+      "priority": "P2",
+      "suggested_owner_role": "AI Governance / Legal",
+      "illustrative_evidence": [
+        "incident register",
+        "escalation and notification record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-WORKPLACE-001",
+      "title": "Workplace AI notification review",
+      "objective": "Where applicable, notify workers and representatives before use of high-risk AI systems at work, coordinating with employment-law obligations.",
+      "control_type": "transparency",
+      "priority": "P2",
+      "suggested_owner_role": "HR / Legal",
+      "illustrative_evidence": [
+        "notice",
+        "consultation or communication record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-HR-NOTICE-001",
+      "title": "Affected-person information procedure",
+      "objective": "Determine when high-risk AI use requires information to affected persons and document the communication process.",
+      "control_type": "transparency",
+      "priority": "P2",
+      "suggested_owner_role": "Business Owner / Legal",
+      "illustrative_evidence": [
+        "notice template",
+        "communication record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-FRIA-001",
+      "title": "Fundamental rights impact assessment screening",
+      "objective": "Screen Article 27 applicability; where triggered, coordinate assessment of affected groups, use, risks, oversight, mitigation and notification.",
+      "control_type": "impact_assessment",
+      "priority": "P2",
+      "suggested_owner_role": "Legal / AI Governance",
+      "illustrative_evidence": [
+        "FRIA applicability decision",
+        "FRIA",
+        "notification record"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-TRANSP-001",
+      "title": "AI interaction and exposure disclosure",
+      "objective": "Screen whether users/persons must be informed of AI interaction or exposure and ensure clear, accessible notice at required time.",
+      "control_type": "transparency",
+      "priority": "P1",
+      "suggested_owner_role": "Product Owner / Communications",
+      "illustrative_evidence": [
+        "UI disclosure",
+        "notice wording",
+        "deployment check"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-TRANSP-002",
+      "title": "Synthetic output marking review",
+      "objective": "Where organization is an AI system provider, assess machine-readable marking/detectability requirements and applicable exceptions/technical feasibility.",
+      "control_type": "technical_transparency",
+      "priority": "P2",
+      "suggested_owner_role": "Technical Owner",
+      "illustrative_evidence": [
+        "provider technical documentation",
+        "marking test"
+      ]
+    },
+    {
+      "control_id": "CTL-AIA-TRANSP-003",
+      "title": "Deepfake/public-interest text disclosure",
+      "objective": "For deployer-generated content, screen deepfake and public-interest text publication cases and implement required disclosure or document exception.",
+      "control_type": "content_governance",
+      "priority": "P1",
+      "suggested_owner_role": "Communications / Legal",
+      "illustrative_evidence": [
+        "content review",
+        "label/disclosure",
+        "editorial review evidence"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-DATA-001",
+      "title": "Personal-data mapping and minimisation",
+      "objective": "Record purposes, data categories, data sources, recipients, retention and minimisation for AI-related processing.",
+      "control_type": "privacy",
+      "priority": "P1",
+      "suggested_owner_role": "Data Owner / DPO",
+      "illustrative_evidence": [
+        "data map",
+        "purpose statement",
+        "retention rule"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-LAWFUL-001",
+      "title": "Lawful-basis assessment",
+      "objective": "Record an Article 6 lawful basis and rationale for each personal-data processing purpose.",
+      "control_type": "privacy",
+      "priority": "P1",
+      "suggested_owner_role": "Controller / DPO",
+      "illustrative_evidence": [
+        "lawful-basis record",
+        "legitimate-interest assessment where relevant"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-SPECIAL-001",
+      "title": "Special-category data screening",
+      "objective": "Screen Article 9 and Article 10 data; document applicable condition and safeguards or prohibit/escalate processing.",
+      "control_type": "privacy",
+      "priority": "P1",
+      "suggested_owner_role": "DPO / Legal",
+      "illustrative_evidence": [
+        "data-category assessment",
+        "Article 9 condition and safeguards"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-TRANSP-001",
+      "title": "Privacy and AI transparency review",
+      "objective": "Review privacy notices and AI-related notices for the processing and use context, including Articles 13/14 and relevant AI Act disclosures.",
+      "control_type": "transparency",
+      "priority": "P1",
+      "suggested_owner_role": "DPO / Communications",
+      "illustrative_evidence": [
+        "privacy notice",
+        "AI interaction notice",
+        "review approval"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-AUTO-DEC-001",
+      "title": "Automated decision-making screening",
+      "objective": "Determine whether decisions are solely automated and have legal/similarly significant effects; assess exceptions, safeguards and genuine human involvement.",
+      "control_type": "assessment",
+      "priority": "P1",
+      "suggested_owner_role": "DPO / Legal / Business Owner",
+      "illustrative_evidence": [
+        "decision flow",
+        "human involvement evidence",
+        "Article 22 analysis"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-ACCOUNT-001",
+      "title": "Accountability evidence record",
+      "objective": "Maintain proportionate records showing decisions, controls, owners, reviews and approvals relevant to controller accountability.",
+      "control_type": "governance",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "decision log",
+        "control evidence",
+        "review history"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-PRIVACY-DESIGN-001",
+      "title": "Privacy by design review",
+      "objective": "Include data-protection safeguards in AI system selection, configuration, design and change review.",
+      "control_type": "privacy",
+      "priority": "P2",
+      "suggested_owner_role": "Product / IT / DPO",
+      "illustrative_evidence": [
+        "design review",
+        "default configuration",
+        "safeguard decisions"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-VENDOR-001",
+      "title": "Vendor and processor review",
+      "objective": "Determine vendor role by processing purpose; review Article 28 terms, subprocessors, security, data use, retention and deletion.",
+      "control_type": "vendor_management",
+      "priority": "P1",
+      "suggested_owner_role": "Procurement / DPO",
+      "illustrative_evidence": [
+        "vendor assessment",
+        "DPA where applicable",
+        "subprocessor review"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-ROPA-001",
+      "title": "ROPA linkage",
+      "objective": "Link AI processing operations to the organization's Article 30 records and assess whether the under-250 exception applies.",
+      "control_type": "privacy",
+      "priority": "P1",
+      "suggested_owner_role": "DPO / Privacy Lead",
+      "illustrative_evidence": [
+        "ROPA entry or cross-reference",
+        "exception analysis"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-SEC-001",
+      "title": "Personal-data security review",
+      "objective": "Assess technical and organisational measures proportionate to the processing risk, including access, confidentiality, resilience and testing.",
+      "control_type": "security",
+      "priority": "P1",
+      "suggested_owner_role": "IT Security / DPO",
+      "illustrative_evidence": [
+        "security assessment",
+        "access review",
+        "testing/incident evidence"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-DPIA-001",
+      "title": "DPIA screening and escalation",
+      "objective": "Screen against Article 35 criteria and supervisory authority lists; document decision and conduct/escalate DPIA where required.",
+      "control_type": "impact_assessment",
+      "priority": "P1",
+      "suggested_owner_role": "Controller / DPO",
+      "illustrative_evidence": [
+        "DPIA screening",
+        "DPIA or reasoned no-DPIA record"
+      ]
+    },
+    {
+      "control_id": "CTL-GDPR-TRANSFER-001",
+      "title": "International transfer assessment",
+      "objective": "Map data access/recipients and assess Chapter V transfer mechanism, safeguards and supplementary measures as applicable.",
+      "control_type": "vendor_management",
+      "priority": "P1",
+      "suggested_owner_role": "DPO / Procurement",
+      "illustrative_evidence": [
+        "data-flow map",
+        "adequacy or safeguard record",
+        "TIA where relevant"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-INCIDENT-001",
+      "title": "AI and personal-data incident management",
+      "objective": "Record AI incidents and route personal-data breaches to the GDPR breach workflow with role, risk and timing assessment.",
+      "control_type": "incident_management",
+      "priority": "P2",
+      "suggested_owner_role": "Security / DPO / AI Governance",
+      "illustrative_evidence": [
+        "incident record",
+        "escalation decision",
+        "notification record if required"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-EVIDENCE-001",
+      "title": "Evidence and document management",
+      "objective": "Store versioned evidence with owner, date, source, linked system/control and review date.",
+      "control_type": "documentation",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "document metadata",
+        "version history",
+        "evidence link"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-CHANGE-001",
+      "title": "AI system change and periodic review",
+      "objective": "Trigger reassessment on changes to purpose, model/vendor, data, users, integrations, geography or regulatory assumptions.",
+      "control_type": "lifecycle",
+      "priority": "P1",
+      "suggested_owner_role": "System Owner / AI Governance",
+      "illustrative_evidence": [
+        "change request",
+        "reassessment record",
+        "periodic review"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-POLICY-001",
+      "title": "AI policy lifecycle",
+      "objective": "Maintain an approved AI usage policy, owner, scope, review date, communications and exception process.",
+      "control_type": "policy",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "approved policy",
+        "version history",
+        "acknowledgement"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-ROLE-001",
+      "title": "Governance role assignment",
+      "objective": "Assign accountable executive, AI governance owner, system owners, technical/security and privacy/legal stakeholders.",
+      "control_type": "governance",
+      "priority": "P1",
+      "suggested_owner_role": "Management",
+      "illustrative_evidence": [
+        "RACI",
+        "role acceptance"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-SCOPE-001",
+      "title": "AIMS scope and context statement",
+      "objective": "Document organizational scope, internal/external issues and interested parties for voluntary ISO 42001 alignment.",
+      "control_type": "governance",
+      "priority": "P2",
+      "suggested_owner_role": "Management / AI Governance",
+      "illustrative_evidence": [
+        "AIMS scope",
+        "context review"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-RISK-001",
+      "title": "AI risk register and treatment",
+      "objective": "Maintain AI-specific risk records, owners, likelihood/impact rationale, treatment and residual risk acceptance.",
+      "control_type": "risk_management",
+      "priority": "P1",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "risk register",
+        "treatment plan",
+        "risk acceptance"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-MONITOR-001",
+      "title": "Governance performance review",
+      "objective": "Define indicators and periodic management review for inventory coverage, open actions, incidents, training and control effectiveness.",
+      "control_type": "monitoring",
+      "priority": "P2",
+      "suggested_owner_role": "Management / AI Governance",
+      "illustrative_evidence": [
+        "KPI definitions",
+        "review minutes"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-IMPROVE-001",
+      "title": "Corrective action and continual improvement",
+      "objective": "Track findings, root causes, corrective actions and closure evidence.",
+      "control_type": "improvement",
+      "priority": "P2",
+      "suggested_owner_role": "AI Governance Manager",
+      "illustrative_evidence": [
+        "finding record",
+        "corrective action",
+        "closure evidence"
+      ]
+    },
+    {
+      "control_id": "CTL-GOV-ACCESS-001",
+      "title": "Tenant and role-based access control",
+      "objective": "Apply least-privilege access, tenant separation and periodic access review to the governance platform.",
+      "control_type": "security",
+      "priority": "P1",
+      "suggested_owner_role": "Platform Administrator",
+      "illustrative_evidence": [
+        "role matrix",
+        "access log",
+        "tenant-isolation tests"
+      ]
+    }
+  ],
+  "requirement_control_mappings": [
+    {
+      "requirement_id": "AIA-SCOPE-ROLE-001",
+      "control_id": "CTL-GOV-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-SCOPE-ROLE-001",
+      "control_id": "CTL-GOV-002",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-SCOPE-ROLE-001",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART4-001",
+      "control_id": "CTL-AIA-LIT-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART4-001",
+      "control_id": "CTL-GOV-EVIDENCE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART4-001",
+      "control_id": "CTL-GOV-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART5-001",
+      "control_id": "CTL-AIA-PROHIB-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART5-001",
+      "control_id": "CTL-GOV-CHANGE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART5-002",
+      "control_id": "CTL-AIA-PROHIB-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART5-002",
+      "control_id": "CTL-GOV-CHANGE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXIII-001",
+      "control_id": "CTL-AIA-HR-ANNEXIII-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXIII-001",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXIII-001",
+      "control_id": "CTL-GOV-RISK-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXI-001",
+      "control_id": "CTL-AIA-HR-ANNEXI-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART6-ANNEXI-001",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART13-001",
+      "control_id": "CTL-AIA-VENDOR-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART25-001",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART25-001",
+      "control_id": "CTL-GOV-CHANGE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-001",
+      "control_id": "CTL-AIA-HR-OPS-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-001",
+      "control_id": "CTL-AIA-HR-HUMAN-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-003",
+      "control_id": "CTL-AIA-HR-OPS-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-003",
+      "control_id": "CTL-AIA-HR-DATA-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-006",
+      "control_id": "CTL-AIA-HR-LOG-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-006",
+      "control_id": "CTL-AIA-WORKPLACE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-008",
+      "control_id": "CTL-AIA-HR-INCIDENT-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART26-008",
+      "control_id": "CTL-AIA-HR-NOTICE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART27-001",
+      "control_id": "CTL-AIA-FRIA-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-001",
+      "control_id": "CTL-AIA-TRANSP-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-001",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-002",
+      "control_id": "CTL-AIA-TRANSP-002",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-002",
+      "control_id": "CTL-AIA-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-003",
+      "control_id": "CTL-AIA-TRANSP-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-003",
+      "control_id": "CTL-AIA-PROHIB-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-004",
+      "control_id": "CTL-AIA-TRANSP-003",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "AIA-ART50-004",
+      "control_id": "CTL-AIA-TRANSP-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART5-001",
+      "control_id": "CTL-GDPR-DATA-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART5-001",
+      "control_id": "CTL-GDPR-ACCOUNT-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART5-001",
+      "control_id": "CTL-GDPR-SEC-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART6-001",
+      "control_id": "CTL-GDPR-LAWFUL-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART9-001",
+      "control_id": "CTL-GDPR-SPECIAL-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART9-001",
+      "control_id": "CTL-GDPR-LAWFUL-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART13-14-001",
+      "control_id": "CTL-GDPR-TRANSP-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART22-001",
+      "control_id": "CTL-GDPR-AUTO-DEC-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART22-001",
+      "control_id": "CTL-GDPR-TRANSP-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART24-001",
+      "control_id": "CTL-GDPR-ACCOUNT-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART24-001",
+      "control_id": "CTL-GOV-EVIDENCE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART25-001",
+      "control_id": "CTL-GDPR-PRIVACY-DESIGN-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART28-001",
+      "control_id": "CTL-GDPR-VENDOR-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART30-001",
+      "control_id": "CTL-GDPR-ROPA-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART32-001",
+      "control_id": "CTL-GDPR-SEC-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART32-001",
+      "control_id": "CTL-GOV-ACCESS-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART35-001",
+      "control_id": "CTL-GDPR-DPIA-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART44-49-001",
+      "control_id": "CTL-GDPR-TRANSFER-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART44-49-001",
+      "control_id": "CTL-GDPR-VENDOR-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART33-34-001",
+      "control_id": "CTL-GOV-INCIDENT-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "GDPR-ART33-34-001",
+      "control_id": "CTL-GDPR-SEC-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-CTX-001",
+      "control_id": "CTL-GOV-SCOPE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-LEAD-001",
+      "control_id": "CTL-GOV-POLICY-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-LEAD-001",
+      "control_id": "CTL-GOV-ROLE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-RISK-001",
+      "control_id": "CTL-GOV-RISK-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-RISK-001",
+      "control_id": "CTL-GOV-CHANGE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-PERF-001",
+      "control_id": "CTL-GOV-MONITOR-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    },
+    {
+      "requirement_id": "ISO42001-PERF-001",
+      "control_id": "CTL-GOV-IMPROVE-001",
+      "mapping_type": "supports_implementation",
+      "note": "Illustrative operational mapping; applicability must be confirmed for the specific organization and use case."
+    }
+  ]
+}

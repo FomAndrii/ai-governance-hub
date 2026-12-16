@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: aih-postgres
+    environment:
+      POSTGRES_DB: ai_governance_hub
+      POSTGRES_USER: aih
+      POSTGRES_PASSWORD: aih_dev_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - aih_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U aih -d ai_governance_hub"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  aih_pgdata:
